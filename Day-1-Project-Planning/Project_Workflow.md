@@ -1,6 +1,6 @@
 # Project Workflow
 
-## Mental Health Score Predictor System with AI Chatbot
+## Mental Health Score Predictor System with AI Chatbot by using prompt engineering and fine-tuning 
 
 ### 1. User Interaction
 The user opens the web application and starts interacting with the AI chatbot.
